@@ -3,6 +3,10 @@ Navigates notes and plans for each Tech Talk Contains Test Prep plans and partic
 ## Challenges
 
 ## Code Snippets
+`for(int j = 0; j < matrix[i].length; ++j) { // checking each element of the row | when j = matrix length, moves to next row
+                if (matrix[i][j] == -1) { // if the value in the matrix = -1
+                    myOutput += " "; // replace the value in the matrix with a space
+                }`
 
 ## GitHub
 
