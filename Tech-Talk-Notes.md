@@ -1,4 +1,19 @@
-Tech Talk 8:
+# Tech Talk 0 - Data Structures
+
+Data Structures Definition:
+* Method of organizing
+* Single integer values
+* Help programmers build what they want
+* Optimized and efficient code
+![](https://www.tutorialscan.com/wp-content/uploads/2018/11/Data-Structure-Types.png)
+
+Programming Paradigms:
+* Imperative
+* > fff
+
+* Object Oriented
+
+# Tech Talk 8:
 
 Linked List: 
 * Linked list are a way of keeping and managing a list of Objects
