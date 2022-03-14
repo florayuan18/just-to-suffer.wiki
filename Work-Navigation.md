@@ -2,6 +2,7 @@ Navigates notes and plans for each Tech Talk Contains Test Prep plans and partic
 
 ## Challenges
 **Week 0 - Menu**
+
 Challenges:
 * Create alternate menu with data structure
 * Swap numbers and add to Menu
@@ -14,5 +15,8 @@ Challenges:
                 }`
 
 ## GitHub
+[Challenge 1](https://github.com/florayuan18/just-to-suffer/commit/fa51cfa45fe7f2baf52cd41939b30adbe716edbf#diff-a381d0919fb872c439419597c681ac66f7118bbd4f996f621ac854da5cbf8e6cR1-R42)
+Challenge 2
+Challenge 3
 
 ## Replit
